@@ -1,0 +1,51 @@
+/* Stack técnico (etiquetas agrupadas, sin barras de nivel) y competencias */
+.stack__cabecera { display: grid; gap: 1.5rem; align-items: center; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.stack__ilustraciones { display: flex; gap: 1rem; justify-content: flex-start; }
+.stack__ilustraciones > div { width: min(48%, 15rem); color: var(--blanco); }
+.stack__ilustraciones svg { width: 100%; height: auto; }
+
+.rejilla-stack { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+.grupo-stack {
+  padding: 1.4rem 1.5rem; border-radius: 1.75rem;
+  background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(6px);
+  transition: transform 0.5s var(--curva-rebote), background 0.3s, border-color 0.3s;
+}
+.grupo-stack:hover { transform: translateY(-5px) rotate(-0.5deg); background: rgba(255, 255, 255, 0.12); border-color: var(--color-grupo, var(--cielo)); }
+.grupo-stack h3 { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem; font-family: var(--fuente-display); font-size: 1.15rem; letter-spacing: -0.01em; }
+.grupo-stack h3 i { width: 0.8rem; height: 0.8rem; border-radius: 4px; background: var(--color-grupo, var(--cielo)); transform: rotate(45deg); }
+.grupo-stack__etiquetas { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.etiqueta-tecnologia {
+  padding: 0.4rem 0.85rem; border-radius: 999px; font-family: var(--fuente-mono); font-size: 0.76rem;
+  background: var(--color-grupo, var(--cielo)); color: var(--marino); font-weight: 500;
+  transition: transform 0.4s var(--curva-rebote);
+}
+.etiqueta-tecnologia:hover { transform: translateY(-3px) scale(1.07) rotate(-2deg); }
+.grupo-stack--estudio .etiqueta-tecnologia { background: transparent; border: 1.5px dashed var(--color-grupo); color: var(--blanco); }
+
+/* Competencias */
+.rejilla-competencias { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+.competencia {
+  position: relative; padding: 1.7rem 1.5rem; border-radius: 1.9rem; overflow: hidden;
+  background: var(--fondo-competencia); color: var(--color-competencia, var(--blanco));
+  box-shadow: 0 26px 40px -26px var(--sombra-competencia, rgba(16, 22, 58, 0.6));
+  transition: transform 0.55s var(--curva-rebote);
+}
+.competencia:hover { transform: translateY(-8px) rotate(var(--giro-hover, -1deg)); }
+.competencia__numero { font-family: var(--fuente-mono); font-size: 0.75rem; letter-spacing: 0.1em; opacity: 0.8; }
+.competencia h3 { margin-top: 0.8rem; font-family: var(--fuente-display); font-size: 1.4rem; line-height: 1.12; letter-spacing: -0.02em; }
+.competencia p { margin-top: 0.7rem; font-size: 0.95rem; opacity: 0.92; }
+.competencia:nth-child(1) { --fondo-competencia: linear-gradient(145deg, #1F6FEB, #4DA3FF); --sombra-competencia: rgba(31, 111, 235, 0.7); }
+.competencia:nth-child(2) { --fondo-competencia: linear-gradient(145deg, #FF4B2B, #FF8A3D); --sombra-competencia: rgba(255, 75, 43, 0.7); --giro-hover: 1deg; }
+.competencia:nth-child(3) { --fondo-competencia: var(--amarillo); --color-competencia: var(--marino); --sombra-competencia: rgba(255, 201, 60, 0.8); }
+.competencia:nth-child(4) { --fondo-competencia: var(--marino); --sombra-competencia: rgba(10, 16, 48, 0.8); --giro-hover: 1deg; }
+
+@media (min-width: 40em) {
+  .rejilla-stack { grid-template-columns: repeat(2, 1fr); }
+  .rejilla-competencias { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 62em) {
+  .stack__cabecera { grid-template-columns: 1.2fr 0.8fr; }
+  .stack__ilustraciones { justify-content: flex-end; }
+  .rejilla-competencias { grid-template-columns: repeat(4, 1fr); }
+}

@@ -1,0 +1,78 @@
+/* ==========================================================================
+   VARIABLES DE IDENTIDAD VISUAL — LA CHARCUTERÍA LA CONCORDIA
+   Paleta extraída del logotipo original:
+   - Rojo vibrante principal (#D81111)
+   - Rosado cálido secundario (#F4979C / #FFE4E6)
+   - Blanco limpio y neutros de alto contraste
+   ========================================================================== */
+
+:root {
+  /* Colores principales de marca */
+  --color-primario: #D81111;
+  --color-primario-hover: #B50D0D;
+  --color-primario-oscuro: #8F0A0A;
+  --color-primario-suave: #FEF2F2;
+  --color-primario-borde: #FECACA;
+
+  /* Colores secundarios (inspirados en el cerdo del logo) */
+  --color-secundario: #E87A82;
+  --color-secundario-claro: #F7B2B7;
+  --color-secundario-suave: #FFF1F2;
+  --color-secundario-borde: #FECDD3;
+
+  /* Superficies y fondos */
+  --color-fondo: #F6F7F9;
+  --color-superficie: #FFFFFF;
+  --color-superficie-alt: #F9FAFB;
+  --color-borde: #E5E7EB;
+  --color-borde-suave: #F1F3F5;
+
+  /* Texto */
+  --color-texto: #111827;
+  --color-texto-secundario: #4B5563;
+  --color-texto-tenue: #6B7280;
+  --color-texto-inverso: #FFFFFF;
+
+  /* Estados semánticos */
+  --color-exito: #15803D;
+  --color-exito-fondo: #DCFCE7;
+  --color-exito-borde: #BBF7D0;
+
+  --color-advertencia: #B45309;
+  --color-advertencia-fondo: #FEF3C7;
+  --color-advertencia-borde: #FDE68A;
+
+  --color-info: #1D4ED8;
+  --color-info-fondo: #DBEAFE;
+  --color-info-borde: #BFDBFE;
+
+  --color-peligro: #B91C1C;
+  --color-peligro-fondo: #FEE2E2;
+  --color-peligro-borde: #FECACA;
+
+  --color-neutro: #374151;
+  --color-neutro-fondo: #F3F4F6;
+
+  /* Tipografía */
+  --fuente-principal: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --fuente-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+
+  /* Dimensiones de diseño */
+  --ancho-sidebar: 268px;
+  --alto-topbar: 68px;
+  --radio-sm: 6px;
+  --radio-md: 10px;
+  --radio-lg: 14px;
+  --radio-xl: 18px;
+  --radio-full: 9999px;
+
+  /* Sombras empresariales sutiles */
+  --sombra-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --sombra-sm: 0 1px 3px rgba(17, 24, 39, 0.06), 0 1px 2px rgba(17, 24, 39, 0.04);
+  --sombra-md: 0 4px 12px rgba(17, 24, 39, 0.07), 0 2px 4px rgba(17, 24, 39, 0.04);
+  --sombra-lg: 0 12px 28px rgba(17, 24, 39, 0.12), 0 4px 10px rgba(17, 24, 39, 0.06);
+
+  /* Transiciones */
+  --transicion-rapida: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transicion-media: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}

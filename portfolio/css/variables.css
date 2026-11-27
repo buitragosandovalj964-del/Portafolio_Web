@@ -1,0 +1,34 @@
+/* Tokens de diseño: paleta viva, tipografía, espaciado y curvas de movimiento */
+:root {
+  --crema: #FFF4E6;
+  --crema-calida: #FFE6CC;
+  --cielo: #4DA3FF;
+  --cielo-claro: #BFE0FF;
+  --cielo-profundo: #1F6FEB;
+  --coral: #FF4B2B;
+  --naranja: #FF8A3D;
+  --amarillo: #FFC93C;
+  --marino: #0A1030;
+  --marino-medio: #141E4D;
+  --tinta: #10163A;
+  --blanco: #FFFFFF;
+  --tinta-suave: rgba(16, 22, 58, 0.68);
+  --blanco-suave: rgba(255, 255, 255, 0.78);
+
+  --degradado-vivo: linear-gradient(120deg, var(--coral), var(--naranja) 55%, var(--amarillo));
+  --degradado-cielo: linear-gradient(135deg, var(--cielo-profundo), var(--cielo) 60%, var(--cielo-claro));
+
+  --fuente-display: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+  --fuente-cuerpo: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+  --fuente-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  --margen-lateral: clamp(1.25rem, 4vw, 3.5rem);
+  --ancho-maximo: 76rem;
+  --espacio-capitulo: clamp(5rem, 11vh, 8.5rem);
+  --radio-capitulo: clamp(1.75rem, 4vw, 3.25rem);
+  --radio-tarjeta: 1.75rem;
+
+  --curva-suave: cubic-bezier(0.16, 1, 0.3, 1);
+  --curva-rebote: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --curva-elegante: cubic-bezier(0.33, 1, 0.68, 1);
+}

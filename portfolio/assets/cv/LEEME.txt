@@ -1,0 +1,7 @@
+HOJA DE VIDA
+============
+El portafolio descarga: Hoja_De_Vida_Sebastian_Buitrago.pdf
+
+Para actualizarla, reemplaza ese archivo conservando el nombre.
+Si prefieres otro nombre, cambia `rutaCurriculum` en js/configuracion.js
+y el href de respaldo del botón del hero en index.html (marcado con un comentario).

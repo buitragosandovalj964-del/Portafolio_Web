@@ -1,0 +1,37 @@
+/* Keyframes y revelados vinculados al scroll */
+@keyframes pulso-estado { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.7); } }
+@keyframes latido { 0% { box-shadow: 0 0 0 0 rgba(29, 185, 84, 0.6); } 70%, 100% { box-shadow: 0 0 0 10px rgba(29, 185, 84, 0); } }
+@keyframes giro-lento { to { transform: rotate(360deg); } }
+@keyframes desplazar-cinta { to { transform: translateX(-50%); } }
+@keyframes desplazar-degradado { to { background-position: 100% 0; } }
+@keyframes flotar { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+@keyframes balanceo { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg) scale(1.08); } }
+@keyframes deriva-a { to { transform: translate(-6vw, 5vw) scale(1.15); } }
+@keyframes deriva-b { to { transform: translate(7vw, -4vw) scale(1.1); } }
+
+/* Revelado: titulares enmascarados por línea */
+[data-revelar="linea"] { display: block; overflow: hidden; padding-bottom: 0.12em; }
+[data-revelar="linea"] > span { display: block; transform: translateY(110%) rotate(3deg); transform-origin: left bottom; transition: transform 1s var(--curva-suave); transition-delay: calc(var(--orden, 0) * 90ms); }
+[data-revelar="linea"].es-visible > span { transform: none; }
+
+/* Revelado: giro 3D (tarjetas y bloques) */
+[data-revelar="giro"] { opacity: 0; transform: perspective(900px) rotateX(16deg) translateY(36px) scale(0.95); transform-origin: 50% 100%; transition: opacity 0.7s, transform 1s var(--curva-rebote); transition-delay: calc(var(--orden, 0) * 100ms); }
+[data-revelar="giro"].es-visible { opacity: 1; transform: none; }
+
+/* Revelado: entra desde el lado */
+[data-revelar="lateral"] { opacity: 0; transform: translateX(-36px) rotate(-1deg); transition: opacity 0.8s, transform 0.9s var(--curva-suave); transition-delay: calc(var(--orden, 0) * 80ms); }
+[data-revelar="lateral"].es-visible { opacity: 1; transform: none; }
+
+/* Revelado: pop con rebote */
+[data-revelar="pop"] { opacity: 0; transform: scale(0.8) rotate(-3deg); transition: opacity 0.5s, transform 0.8s var(--curva-rebote); transition-delay: calc(var(--orden, 0) * 70ms); }
+[data-revelar="pop"].es-visible { opacity: 1; transform: none; }
+
+/* Las tarjetas inclinables conservan su transform propio: el revelado usa la propiedad scale/translate */
+[data-parallax] { will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+  [data-revelar], [data-revelar] > span, .hero [data-entrada] { opacity: 1 !important; transform: none !important; }
+  .cinta__pista { animation: none; }
+}

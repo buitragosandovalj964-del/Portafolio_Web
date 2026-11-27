@@ -1,0 +1,26 @@
+/* Ajustes para pantallas pequeñas y dispositivos táctiles */
+@media (max-width: 40em) {
+  .cabecera__etiqueta { font-size: 0; gap: 0; padding: 0.7rem; }
+  .cabecera__etiqueta .cabecera__punto { margin: 0; }
+  .cabecera { grid-template-columns: auto 1fr; }
+  .cabecera__pildoras { justify-self: end; }
+  .hero { padding-top: 6.5rem; }
+  .cinta { left: -1%; right: -1%; }
+  /* La escena ocupa solo la parte alta del hero y se atenúa para no competir con el texto */
+  .hero__escena { bottom: auto; height: 80svh; }
+  .hero__escena canvas { opacity: 0.55; }
+  .hero__visual { width: min(88%, 22rem); }
+  .chip-flotante--a { left: -3%; } .chip-flotante--b { right: -3%; } .chip-flotante--c { left: -4%; } .chip-flotante--d { right: -2%; }
+  .collage { min-height: 30rem; }
+  .foto-logro--equipo { width: 60%; } .foto-logro--diploma { width: 50%; } .foto-logro--trabajo { width: 56%; left: 20%; }
+  .foto-logro figcaption { top: 0.9rem; left: 0.9rem; padding: 0.25rem 0.6rem; font-size: 0.56rem; max-width: calc(100% - 1.8rem); }
+  .tarjeta { min-height: 23rem; }
+  .formacion__item { grid-template-columns: 1fr; }
+  .formacion__fecha { justify-self: start; }
+  .modal { padding: 0; align-items: end; }
+  .modal__panel { max-height: 94svh; border-radius: 1.8rem 1.8rem 0 0; }
+}
+
+@media (hover: none) {
+  .tarjeta, .retrato-3d { transform: none !important; }
+}

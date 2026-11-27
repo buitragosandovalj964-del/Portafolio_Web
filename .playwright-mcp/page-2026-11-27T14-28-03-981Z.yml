@@ -1,0 +1,397 @@
+- generic [active] [ref=f3e1]:
+  - link "Saltar al contenido" [ref=f3e2] [cursor=pointer]:
+    - /url: "#contenido"
+  - banner:
+    - link "Portafolio web, ir al inicio" [ref=f3e3] [cursor=pointer]:
+      - /url: "#inicio"
+      - text: Portafolio web
+    - generic [ref=f3e5]:
+      - button "Menú" [ref=f3e6] [cursor=pointer]
+      - link "Contacto" [ref=f3e9] [cursor=pointer]:
+        - /url: "#contacto"
+        - text: Contacto
+        - generic [aria-hidden] [ref=f3e10]: →
+  - main [ref=f3e11]:
+    - region "Jhoan Sebastián Buitrago Sandoval — Hola, soy Sebastián Desarrollador de Software Junior · Full Stack" [ref=f3e12]:
+      - generic [ref=f3e15]:
+        - generic [ref=f3e16]:
+          - paragraph [ref=f3e17]: Buscando oportunidad laboral · Bucaramanga, Colombia
+          - heading "Jhoan Sebastián Buitrago Sandoval — Hola, soy Sebastián Desarrollador de Software Junior · Full Stack" [level=1] [ref=f3e19]:
+            - generic [ref=f3e20]: Jhoan Sebastián Buitrago Sandoval —
+            - text: Hola, soy Sebastián
+            - generic [ref=f3e21]: Desarrollador de Software Junior · Full Stack
+          - paragraph [ref=f3e22]:
+            - text: Construyo
+            - strong [ref=f3e23]: aplicaciones backend con Java y MySQL
+            - text: ", interfaces web con HTML, CSS y JavaScript y"
+            - strong [ref=f3e24]: automatizaciones con n8n
+            - text: que conectan APIs y servicios para eliminar tareas manuales.
+          - generic [ref=f3e25]: Ganador · Visual Agents Hackathon 2026
+          - generic [ref=f3e29]:
+            - link "Ver proyectos" [ref=f3e30] [cursor=pointer]:
+              - /url: "#proyectos"
+              - text: Ver proyectos
+              - generic [aria-hidden] [ref=f3e31]: ↘
+            - link "Descargar CV" [ref=f3e32] [cursor=pointer]:
+              - /url: assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf
+              - text: Descargar CV
+              - generic [aria-hidden] [ref=f3e33]: ↓
+          - generic [ref=f3e34]:
+            - link "GitHub ↗" [ref=f3e35] [cursor=pointer]:
+              - /url: https://github.com/buitragosandovalj964-del
+            - link "LinkedIn ↗" [ref=f3e36] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/jhoan-sebasti%C3%A1n-buitrago-sandoval-30b52241a/
+            - link "Correo ↗" [ref=f3e37] [cursor=pointer]:
+              - /url: mailto:buitragosandovalj964@gmail.com
+        - generic [ref=f3e39]:
+          - generic [ref=f3e40]:
+            - img "Retrato de Jhoan Sebastián Buitrago Sandoval con traje" [ref=f3e41]
+            - generic [ref=f3e42]:
+              - strong [ref=f3e43]: SebastiánBuitrago
+              - generic [ref=f3e45]: Full Stack Jr.
+          - generic [aria-hidden] [ref=f3e46]: Java
+          - generic [aria-hidden] [ref=f3e47]: MySQL
+          - generic [aria-hidden] [ref=f3e48]: n8n
+          - generic [aria-hidden] [ref=f3e49]: JavaScript
+    - generic [aria-hidden]:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Java
+            - generic: MySQL
+            - generic: JavaScript
+            - generic: Python
+            - generic: n8n
+            - generic: Spring Boot
+            - generic: HTML5
+            - generic: CSS3
+            - generic: Git
+            - generic: GitHub
+            - generic: SQL
+            - generic: Web Components
+            - generic: APIs REST
+          - generic:
+            - generic: Java
+            - generic: MySQL
+            - generic: JavaScript
+            - generic: Python
+            - generic: n8n
+            - generic: Spring Boot
+            - generic: HTML5
+            - generic: CSS3
+            - generic: Git
+            - generic: GitHub
+            - generic: SQL
+            - generic: Web Components
+            - generic: APIs REST
+    - region "Sobre mí" [ref=f3e50]:
+      - generic [ref=f3e51]:
+        - generic [ref=f3e52]:
+          - heading "Sobre mí" [level=2] [ref=f3e53]
+          - generic [ref=f3e56]: 01 · Perfil
+        - generic [ref=f3e57]:
+          - generic [ref=f3e58]:
+            - paragraph [ref=f3e59]: Desarrollador de software junior en formación en Campuslands y Técnico en Sistemas Teleinformáticos (SENA). Actualmente realizo mis prácticas en ESSA.
+            - paragraph [ref=f3e60]:
+              - text: Construyo aplicaciones backend con
+              - strong [ref=f3e61]: Java y MySQL
+              - text: ", interfaces web con HTML, CSS y JavaScript y automatizaciones con"
+              - strong [ref=f3e62]: n8n
+              - text: que conectan APIs y servicios para eliminar tareas manuales. Ganador de la
+              - strong [ref=f3e63]: Visual Agents Hackathon 2026
+              - text: (Voxel51).
+            - paragraph [ref=f3e64]: Puedo aportar en el desarrollo de funcionalidades, el diseño de bases de datos y la integración de sistemas, mientras profundizo en Spring Boot, arquitectura de software y buenas prácticas de código. Busco una oportunidad laboral en un equipo tecnológico donde crecer como desarrollador Full Stack.
+          - generic [ref=f3e65]:
+            - generic [ref=f3e66]:
+              - heading "Ubicación" [level=3] [ref=f3e67]
+              - paragraph [ref=f3e68]: Bucaramanga, Santander, Colombia
+            - generic [ref=f3e69]:
+              - heading "Idiomas" [level=3] [ref=f3e70]
+              - generic [ref=f3e71]:
+                - generic [ref=f3e72]: Español
+                - generic [ref=f3e73]: Nativo
+              - generic [ref=f3e74]:
+                - generic [ref=f3e75]: Inglés
+                - generic [ref=f3e76]: A2 · básico
+            - generic [ref=f3e77]:
+              - heading "Intereses" [level=3] [ref=f3e78]
+              - generic [ref=f3e79]:
+                - generic [ref=f3e80]: Desarrollo Full Stack
+                - generic [ref=f3e81]: Backend
+                - generic [ref=f3e82]: Aplicaciones web
+                - generic [ref=f3e83]: Software empresarial
+                - generic [ref=f3e84]: Automatización de procesos
+                - generic [ref=f3e85]: Integración de APIs
+                - generic [ref=f3e86]: Bases de datos
+    - region "Ganador de la Visual Agents Hackathon 2026" [ref=f3e87]:
+      - generic [ref=f3e88]:
+        - generic [ref=f3e89]:
+          - generic [ref=f3e90]: Logro destacado
+          - heading "Ganador de la Visual Agents Hackathon 2026" [level=2] [ref=f3e94]:
+            - generic [ref=f3e95]: Ganador de la
+            - generic [ref=f3e97]: Visual Agents Hackathon 2026
+          - paragraph [ref=f3e99]:
+            - text: Patrocinada por
+            - strong [ref=f3e100]: Voxel51
+            - text: ". Trabajo en equipo: desarrollamos una solución de"
+            - strong [ref=f3e101]: inteligencia artificial y visión por computadora
+            - text: para monitorear la atención académica en tiempo real.
+          - list [ref=f3e102]:
+            - listitem [ref=f3e103]: Analiza video en vivo del aula.
+            - listitem [ref=f3e104]: Detecta distracciones e identifica cuándo un estudiante sostiene o usa el celular.
+            - listitem [ref=f3e105]: Ajusta dinámicamente su índice de atención (score).
+          - generic [ref=f3e106]:
+            - generic [ref=f3e107]: "Team ganador · Reto #3"
+            - generic [ref=f3e108]: Talento Innovador
+            - generic [ref=f3e109]: Voxel51 · FiftyOne
+        - generic [ref=f3e110]:
+          - 'figure "Team ganador · Reto #3" [ref=f3e111]':
+            - img "Equipo ganador de la Visual Agents Hackathon 2026 con el cartel Team Ganador, Reto número 3" [ref=f3e112]
+          - figure "Talento Innovador" [ref=f3e114]:
+            - img "Jhoan Sebastián con su diploma de Talento Innovador, ganador del Reto número 3" [ref=f3e115]
+          - figure "Durante la hackathon" [ref=f3e117]:
+            - img "Puesto de trabajo durante la hackathon con el sistema de visión por computadora detectando personas en pantalla" [ref=f3e118]
+    - region "Proyectos" [ref=f3e120]:
+      - generic [ref=f3e121]:
+        - generic [ref=f3e122]:
+          - generic [ref=f3e123]:
+            - heading "Proyectos" [level=2] [ref=f3e124]
+            - paragraph [ref=f3e127]: Haz clic en cualquier tarjeta para abrir su caso de estudio.
+          - generic [ref=f3e128]: 04 / 04
+        - group "Filtrar proyectos por categoría" [ref=f3e129]:
+          - button [pressed] [ref=f3e130] [cursor=pointer]:
+            - text: Todos
+            - superscript [ref=f3e131]: "04"
+          - button [ref=f3e132] [cursor=pointer]:
+            - text: Backend / Java
+            - superscript [ref=f3e133]: "01"
+          - button [ref=f3e134] [cursor=pointer]:
+            - text: Automatización
+            - superscript [ref=f3e135]: "02"
+          - button [ref=f3e136] [cursor=pointer]:
+            - text: Frontend
+            - superscript [ref=f3e137]: "01"
+        - generic [ref=f3e138]:
+          - 'button "Abrir caso de estudio: Little Horizons ERP" [ref=f3e139] [cursor=pointer]':
+            - generic [ref=f3e140]:
+              - generic [ref=f3e141]:
+                - generic [ref=f3e142]: Backend · Java
+                - generic [ref=f3e143]: ★ Proyecto principal
+              - generic [aria-hidden] [ref=f3e144]: +
+            - generic [ref=f3e274]:
+              - heading "Little Horizons ERP" [level=3] [ref=f3e275]
+              - paragraph [ref=f3e276]: "Sistema de gestión educativa y administrativa: académico, financiero e inventario de un colegio en una base de datos MySQL de 22 tablas."
+              - generic [ref=f3e277]:
+                - generic [ref=f3e278]: Java 17
+                - generic [ref=f3e279]: Maven
+                - generic [ref=f3e280]: MySQL 8
+                - generic [ref=f3e281]: JDBC (PreparedStatement)
+                - generic [ref=f3e282]: OpenPDF
+                - generic [ref=f3e283]: ZXing
+                - generic [ref=f3e284]: NetBeans
+          - 'button "Abrir caso de estudio: AgendaBot" [ref=f3e285] [cursor=pointer]':
+            - generic [ref=f3e286]:
+              - generic [ref=f3e287]: Automatización · n8n
+              - generic [aria-hidden] [ref=f3e289]: +
+            - generic [ref=f3e389]:
+              - heading "AgendaBot" [level=3] [ref=f3e390]
+              - paragraph [ref=f3e391]: Bot de Telegram que gestiona citas, tareas, hábitos y listas, con Google Sheets como base de datos.
+              - generic [ref=f3e392]:
+                - generic [ref=f3e393]: n8n
+                - generic [ref=f3e394]: Telegram Bot API
+                - generic [ref=f3e395]: Google Sheets
+                - generic [ref=f3e396]: Webhooks
+                - generic [ref=f3e397]: ngrok
+          - 'button "Abrir caso de estudio: Automatización de nómina" [ref=f3e398] [cursor=pointer]':
+            - generic [ref=f3e399]:
+              - generic [ref=f3e400]: Automatización · n8n
+              - generic [aria-hidden] [ref=f3e402]: +
+            - generic [ref=f3e604]:
+              - heading "Automatización de nómina" [level=3] [ref=f3e605]
+              - paragraph [ref=f3e606]: Flujo desde Google Forms hasta Google Sheets que calcula deducciones laborales colombianas y convierte USD a COP.
+              - generic [ref=f3e607]:
+                - generic [ref=f3e608]: n8n
+                - generic [ref=f3e609]: Google Forms
+                - generic [ref=f3e610]: Google Sheets
+                - generic [ref=f3e611]: APIs REST
+                - generic [ref=f3e612]: Gmail
+                - generic [ref=f3e613]: Discord
+          - 'button "Abrir caso de estudio: SEBXZ" [ref=f3e614] [cursor=pointer]':
+            - generic [ref=f3e615]:
+              - generic [ref=f3e616]: Frontend · E-commerce
+              - generic [aria-hidden] [ref=f3e618]: +
+            - generic [ref=f3e756]:
+              - heading "SEBXZ" [level=3] [ref=f3e757]
+              - paragraph [ref=f3e758]: Tienda online de ropa enfocada en la experiencia de usuario y la presentación de productos.
+              - generic [ref=f3e759]:
+                - generic [ref=f3e760]: HTML5
+                - generic [ref=f3e761]: CSS3
+                - generic [ref=f3e762]: JavaScript
+                - generic [ref=f3e763]: Web Components
+    - region "Experiencia y formación" [ref=f3e764]:
+      - generic [ref=f3e765]:
+        - generic [ref=f3e766]:
+          - heading "Experiencia y formación" [level=2] [ref=f3e767]
+          - generic [ref=f3e770]: 04 · Trayectoria
+        - generic [ref=f3e771]:
+          - generic [ref=f3e772]:
+            - heading "Experiencia" [level=3] [ref=f3e773]
+            - article [ref=f3e774]:
+              - generic [ref=f3e775]: En curso
+              - heading "Practicante de Desarrollo de Software" [level=3] [ref=f3e777]
+              - paragraph [ref=f3e778]: Electrificadora de Santander (ESSA)
+              - generic [ref=f3e779]:
+                - generic [ref=f3e780]: Marzo 2026 – junio 2027
+                - generic [ref=f3e781]: Presencial · Bucaramanga
+              - paragraph [ref=f3e782]: "Proceso de prácticas en desarrollo de software. En la etapa actual me formo en desarrollo de software en Campuslands con el respaldo de ESSA: backend con Java, bases de datos, desarrollo web y metodologías ágiles. Después viene una etapa productiva dentro de la empresa, aplicando lo aprendido en proyectos reales."
+          - generic [ref=f3e783]:
+            - heading "Formación" [level=3] [ref=f3e784]
+            - generic [ref=f3e785]:
+              - article [ref=f3e786]:
+                - generic [ref=f3e787]: 2026 –actualidad
+                - generic [ref=f3e789]:
+                  - heading "Desarrollo de Software" [level=3] [ref=f3e790]
+                  - paragraph [ref=f3e791]: Campuslands
+              - article [ref=f3e792]:
+                - generic [ref=f3e793]: "2025"
+                - generic [ref=f3e794]:
+                  - heading "Técnico en Sistemas Teleinformáticos" [level=3] [ref=f3e795]
+                  - paragraph [ref=f3e796]: SENA
+              - article [ref=f3e797]:
+                - generic [ref=f3e798]: "2025"
+                - generic [ref=f3e799]:
+                  - heading "Bachiller Académico" [level=3] [ref=f3e800]
+                  - paragraph [ref=f3e801]: Modalidad técnica en Sistemas Teleinformáticos · I.E. San José Trigal del Norte
+    - region "Con qué construyo" [ref=f3e802]:
+      - generic [ref=f3e803]:
+        - generic [ref=f3e805]:
+          - generic [ref=f3e806]: 05 · Stack técnico
+          - heading "Con qué construyo" [level=2] [ref=f3e807]
+          - paragraph [ref=f3e810]: Las tecnologías que uso y las que estoy estudiando, agrupadas por área.
+        - generic [ref=f3e997]:
+          - article [ref=f3e998]:
+            - heading "Lenguajes" [level=3] [ref=f3e999]
+            - list [ref=f3e1001]:
+              - listitem [ref=f3e1002]: Java
+              - listitem [ref=f3e1003]: Python
+              - listitem [ref=f3e1004]: JavaScript
+              - listitem [ref=f3e1005]: SQL
+          - article [ref=f3e1006]:
+            - heading "Backend" [level=3] [ref=f3e1007]
+            - list [ref=f3e1009]:
+              - listitem [ref=f3e1010]: Spring Boot (en formación)
+              - listitem [ref=f3e1011]: APIs REST
+              - listitem [ref=f3e1012]: JDBC
+              - listitem [ref=f3e1013]: Maven
+              - listitem [ref=f3e1014]: Arquitectura cliente-servidor
+              - listitem [ref=f3e1015]: MVC + DAO
+          - article [ref=f3e1016]:
+            - heading "Frontend" [level=3] [ref=f3e1017]
+            - list [ref=f3e1019]:
+              - listitem [ref=f3e1020]: HTML5
+              - listitem [ref=f3e1021]: CSS3
+              - listitem [ref=f3e1022]: Diseño responsive
+              - listitem [ref=f3e1023]: Web Components
+          - article [ref=f3e1024]:
+            - heading "Bases de datos" [level=3] [ref=f3e1025]
+            - list [ref=f3e1027]:
+              - listitem [ref=f3e1028]: MySQL
+              - listitem [ref=f3e1029]: Modelado relacional
+              - listitem [ref=f3e1030]: Consultas SQL
+              - listitem [ref=f3e1031]: DBeaver
+              - listitem [ref=f3e1032]: TiDB Cloud
+          - article [ref=f3e1033]:
+            - heading "Automatización e integración" [level=3] [ref=f3e1034]
+            - list [ref=f3e1036]:
+              - listitem [ref=f3e1037]: n8n
+              - listitem [ref=f3e1038]: Consumo de APIs
+              - listitem [ref=f3e1039]: Chatbots
+              - listitem [ref=f3e1040]: Webhooks
+              - listitem [ref=f3e1041]: Google Sheets
+          - article [ref=f3e1042]:
+            - heading "Herramientas" [level=3] [ref=f3e1043]
+            - list [ref=f3e1045]:
+              - listitem [ref=f3e1046]: Git
+              - listitem [ref=f3e1047]: GitHub
+              - listitem [ref=f3e1048]: VS Code
+              - listitem [ref=f3e1049]: NetBeans
+              - listitem [ref=f3e1050]: Linux
+          - article [ref=f3e1051]:
+            - heading "Metodologías" [level=3] [ref=f3e1052]
+            - list [ref=f3e1054]:
+              - listitem [ref=f3e1055]: Scrum
+              - listitem [ref=f3e1056]: Desarrollo iterativo
+              - listitem [ref=f3e1057]: Trabajo colaborativo
+          - article [ref=f3e1058]:
+            - heading "Fundamentos que estoy estudiando" [level=3] [ref=f3e1059]
+            - list [ref=f3e1061]:
+              - listitem [ref=f3e1062]: Principios SOLID
+              - listitem [ref=f3e1063]: Patrones de diseño
+              - listitem [ref=f3e1064]: Big O
+              - listitem [ref=f3e1065]: CI/CD
+              - listitem [ref=f3e1066]: Docker
+    - region "Cómo trabajo" [ref=f3e1067]:
+      - generic [ref=f3e1068]:
+        - generic [ref=f3e1069]:
+          - heading "Cómo trabajo" [level=2] [ref=f3e1070]
+          - generic [ref=f3e1073]: 06 · Competencias
+        - generic [ref=f3e1074]:
+          - article [ref=f3e1075]:
+            - text: "01"
+            - heading "Calidad antes que cantidad" [level=3] [ref=f3e1076]
+            - paragraph [ref=f3e1077]: Documento mis proyectos para que otros puedan instalarlos y entenderlos.
+          - article [ref=f3e1078]:
+            - text: "02"
+            - heading "Aprendizaje autónomo" [level=3] [ref=f3e1079]
+            - paragraph [ref=f3e1080]: Investigo y depuro errores por mi cuenta antes de escalar.
+          - article [ref=f3e1081]:
+            - text: "03"
+            - heading "Trabajo en equipo" [level=3] [ref=f3e1082]
+            - paragraph [ref=f3e1083]: Hackathon ganada en equipo y proyectos grupales con Scrum.
+          - article [ref=f3e1084]:
+            - text: "04"
+            - heading "Disciplina y constancia" [level=3] [ref=f3e1085]
+            - paragraph [ref=f3e1086]: Cursé la formación técnica del SENA en paralelo con el bachillerato.
+    - region "¿Construimos algo juntos?" [ref=f3e1087]:
+      - generic [ref=f3e1088]:
+        - generic [ref=f3e1089]: 07 · Contacto
+        - heading "¿Construimos algo juntos?" [level=2] [ref=f3e1090]:
+          - generic [ref=f3e1091]: ¿Construimos algo
+          - generic [ref=f3e1093]: juntos?
+        - paragraph [ref=f3e1095]: Busco una oportunidad en un equipo tecnológico donde crecer como desarrollador Full Stack. Escríbeme y conversamos.
+        - generic [ref=f3e1096]:
+          - generic [ref=f3e1097]:
+            - link "buitragosandovalj964@gmail.com" [ref=f3e1098] [cursor=pointer]:
+              - /url: mailto:buitragosandovalj964@gmail.com
+            - generic [ref=f3e1099]:
+              - button "Copiar correo" [ref=f3e1100] [cursor=pointer]:
+                - text: Copiar correo
+                - generic [aria-hidden] [ref=f3e1101]: ⧉
+              - link "Descargar CV" [ref=f3e1102] [cursor=pointer]:
+                - /url: assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf
+                - text: Descargar CV
+                - generic [aria-hidden] [ref=f3e1103]: ↓
+            - status [ref=f3e1104]
+          - generic [ref=f3e1105]:
+            - link "Código GitHub" [ref=f3e1106] [cursor=pointer]:
+              - /url: https://github.com/buitragosandovalj964-del
+              - generic [ref=f3e1107]:
+                - generic [ref=f3e1108]: Código
+                - text: GitHub
+              - generic [aria-hidden] [ref=f3e1109]: ↗
+            - link "Perfil profesional LinkedIn" [ref=f3e1110] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/jhoan-sebasti%C3%A1n-buitrago-sandoval-30b52241a/
+              - generic [ref=f3e1111]:
+                - generic [ref=f3e1112]: Perfil profesional
+                - text: LinkedIn
+              - generic [aria-hidden] [ref=f3e1113]: ↗
+            - link "Escríbeme Correo" [ref=f3e1114] [cursor=pointer]:
+              - /url: mailto:buitragosandovalj964@gmail.com
+              - generic [ref=f3e1115]:
+                - generic [ref=f3e1116]: Escríbeme
+                - text: Correo
+              - generic [aria-hidden] [ref=f3e1117]: ↗
+  - contentinfo [ref=f3e1118]:
+    - generic [ref=f3e1119]: © 2026 Jhoan Sebastián Buitrago Sandoval · Bucaramanga, Colombia
+    - link "Volver arriba ↑" [ref=f3e1120] [cursor=pointer]:
+      - /url: "#inicio"

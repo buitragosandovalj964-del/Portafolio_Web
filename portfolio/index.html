@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio web · Jhoan Sebastián Buitrago</title>
+  <meta name="description" content="Portafolio de Jhoan Sebastián Buitrago Sandoval, desarrollador de software junior Full Stack en Bucaramanga, Colombia. Java, MySQL, desarrollo web y automatización con n8n. Ganador de la Visual Agents Hackathon 2026.">
+  <meta name="theme-color" content="#0A1030">
+  <meta property="og:title" content="Portafolio web · Jhoan Sebastián Buitrago">
+  <meta property="og:description" content="Desarrollador de software junior Full Stack. Java, MySQL, web y automatización. Bucaramanga, Colombia.">
+  <meta property="og:type" content="website">
+  <!-- Al desplegar, agrega aquí og:url y og:image con tu dominio final. -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cabecera.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/cinta.css">
+  <link rel="stylesheet" href="css/sobre-mi.css">
+  <link rel="stylesheet" href="css/logro.css">
+  <link rel="stylesheet" href="css/proyectos.css">
+  <link rel="stylesheet" href="css/trayectoria.css">
+  <link rel="stylesheet" href="css/stack.css">
+  <link rel="stylesheet" href="css/contacto.css">
+  <link rel="stylesheet" href="css/animaciones.css">
+  <link rel="stylesheet" href="css/adaptable.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+  <div class="barra-progreso" id="barra-progreso" aria-hidden="true"><span></span></div>
+
+  <!-- Cabecera: etiqueta + píldoras flotantes -->
+  <header class="cabecera">
+    <a class="cabecera__etiqueta" href="#inicio" aria-label="Portafolio web, ir al inicio"><i class="cabecera__punto" aria-hidden="true"></i>Portafolio web</a>
+    <div class="cabecera__pildoras">
+      <button class="pildora pildora--menu" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu-panel"><span>Menú</span><i class="pildora__punto" aria-hidden="true"></i></button>
+      <a class="pildora pildora--contacto" href="#contacto">Contacto <span class="pildora__flecha" aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <div class="menu-fondo" id="menu-fondo" aria-hidden="true"></div>
+  <nav class="menu-panel" id="menu-panel" aria-label="Navegación principal">
+    <a class="menu-panel__enlace" href="#inicio"><small>00</small>Inicio</a>
+    <a class="menu-panel__enlace" href="#sobre-mi"><small>01</small>Sobre mí</a>
+    <a class="menu-panel__enlace" href="#logro"><small>02</small>Logro</a>
+    <a class="menu-panel__enlace" href="#proyectos"><small>03</small>Proyectos</a>
+    <a class="menu-panel__enlace" href="#trayectoria"><small>04</small>Experiencia y formación</a>
+    <a class="menu-panel__enlace" href="#stack"><small>05</small>Stack técnico</a>
+    <a class="menu-panel__enlace" href="#contacto"><small>06</small>Contacto</a>
+    <div class="menu-panel__pie">
+      <a class="red-social" href="#" data-github-enlace target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="red-social" href="#" data-linkedin-enlace target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </nav>
+
+  <main id="contenido">
+
+    <!-- ========== INICIO ========== -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero__fondo" aria-hidden="true"></div>
+      <div class="hero__escena" id="escena-hero" aria-hidden="true">
+        <canvas id="lienzo-hero"></canvas>
+        <div class="hero__respaldo"></div>
+      </div>
+
+      <div class="contenedor hero__rejilla">
+        <div class="hero__texto">
+          <p class="hero__chip" data-entrada style="--orden:0"><i class="hero__chip-punto" aria-hidden="true"></i>Buscando oportunidad laboral · Bucaramanga, Colombia</p>
+
+          <h1 class="hero__titulo" id="titulo-hero" data-entrada style="--orden:1">
+            <span class="solo-lectores">Jhoan Sebastián Buitrago Sandoval — </span>
+            Hola, soy <span class="texto-degradado">Sebastián</span>
+            <small>Desarrollador de Software Junior · Full Stack</small>
+          </h1>
+
+          <p class="hero__descripcion" data-entrada style="--orden:2">
+            Construyo <strong>aplicaciones backend con Java y MySQL</strong>, interfaces web con HTML, CSS y JavaScript y <strong>automatizaciones con n8n</strong> que conectan APIs y servicios para eliminar tareas manuales.
+          </p>
+
+          <div class="hero__insignia" data-entrada style="--orden:3">
+            <span class="hero__insignia-icono" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3zm-1 4v1a2 2 0 0 0 1.2 1.8A6 6 0 0 1 7 7H6zm12 0h-1c0 .9-.1 1.8-.2 2.6A2 2 0 0 0 18 8V7z"/></svg>
+            </span>
+            Ganador · Visual Agents Hackathon 2026
+          </div>
+
+          <div class="hero__acciones" data-entrada style="--orden:4">
+            <a class="boton boton--primario" href="#proyectos" data-magnetico>Ver proyectos <span class="boton__flecha" aria-hidden="true">↘</span></a>
+            <!-- CV: apunta a assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf.
+                 Para actualizarlo, reemplaza ese PDF (mismo nombre) o cambia la ruta en js/configuracion.js -->
+            <a class="boton boton--contorno" href="assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf" download data-enlace-cv data-magnetico>Descargar CV <span class="boton__flecha" aria-hidden="true">↓</span></a>
+          </div>
+
+          <div class="hero__redes" data-entrada style="--orden:5">
+            <a class="red-social" href="#" data-github-enlace target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="red-social" href="#" data-linkedin-enlace target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="red-social" href="#" data-correo-enlace>Correo ↗</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-entrada style="--orden:2">
+          <div class="retrato-3d" data-inclinar="14">
+            <div class="retrato-3d__tarjeta">
+              <img class="retrato-3d__imagen" src="assets/images/foto-perfil.jpg" alt="Retrato de Jhoan Sebastián Buitrago Sandoval con traje" width="1086" height="1448" fetchpriority="high">
+              <span class="retrato-3d__brillo" aria-hidden="true"></span>
+              <div class="retrato-3d__nombre"><strong>Sebastián<br>Buitrago</strong><span>Full Stack Jr.</span></div>
+            </div>
+            <span class="chip-flotante chip-flotante--a" aria-hidden="true">Java</span>
+            <span class="chip-flotante chip-flotante--b" aria-hidden="true">MySQL</span>
+            <span class="chip-flotante chip-flotante--c" aria-hidden="true">n8n</span>
+            <span class="chip-flotante chip-flotante--d" aria-hidden="true">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cinta-cruce" aria-hidden="true">
+      <div class="cinta"><div class="cinta__pista" data-cinta></div></div>
+    </div>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section class="capitulo capitulo--cielo" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <div class="contenedor">
+        <div class="encabezado-capitulo">
+          <h2 class="titulo-seccion" id="titulo-sobre-mi"><span data-revelar="linea"><span>Sobre mí</span></span></h2>
+          <span class="etiqueta etiqueta--pildora" data-revelar="pop">01 · Perfil</span>
+        </div>
+
+        <div class="sobre-mi__rejilla">
+          <div>
+            <p class="declaracion" data-palabras>Desarrollador de software junior en formación en Campuslands y Técnico en Sistemas Teleinformáticos (SENA). Actualmente realizo mis prácticas en ESSA.</p>
+            <p class="sobre-mi__parrafo" data-revelar="lateral">Construyo aplicaciones backend con <strong>Java y MySQL</strong>, interfaces web con HTML, CSS y JavaScript y automatizaciones con <strong>n8n</strong> que conectan APIs y servicios para eliminar tareas manuales. Ganador de la <strong>Visual Agents Hackathon 2026</strong> (Voxel51).</p>
+            <p class="sobre-mi__parrafo" data-revelar="lateral" style="--orden:1">Puedo aportar en el desarrollo de funcionalidades, el diseño de bases de datos y la integración de sistemas, mientras profundizo en Spring Boot, arquitectura de software y buenas prácticas de código. Busco una oportunidad laboral en un equipo tecnológico donde crecer como desarrollador Full Stack.</p>
+          </div>
+
+          <div class="fichas">
+            <div class="ficha" data-revelar="giro"><h3>Ubicación</h3><p>Bucaramanga, Santander, Colombia</p></div>
+            <div class="ficha" data-revelar="giro" style="--orden:1">
+              <h3>Idiomas</h3>
+              <div class="ficha__idioma"><span>Español</span><span>Nativo</span></div>
+              <div class="ficha__idioma"><span>Inglés</span><span>A2 · básico</span></div>
+            </div>
+            <div class="ficha ficha--acento" data-revelar="giro" style="--orden:2">
+              <h3>Intereses</h3>
+              <div class="ficha__lista">
+                <span class="chip">Desarrollo Full Stack</span><span class="chip">Backend</span><span class="chip">Aplicaciones web</span><span class="chip">Software empresarial</span><span class="chip">Automatización de procesos</span><span class="chip">Integración de APIs</span><span class="chip">Bases de datos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOGRO DESTACADO ========== -->
+    <section class="capitulo capitulo--marino" id="logro" aria-labelledby="titulo-logro">
+      <div class="contenedor logro__rejilla">
+        <div class="logro__texto">
+          <span class="logro__medalla" data-revelar="pop"><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3z"/></svg></span>Logro destacado</span>
+          <h2 class="titulo-seccion" id="titulo-logro">
+            <span data-revelar="linea"><span>Ganador de la</span></span>
+            <span data-revelar="linea" style="--orden:1"><span class="texto-degradado">Visual Agents Hackathon 2026</span></span>
+          </h2>
+          <p data-revelar="lateral">Patrocinada por <strong>Voxel51</strong>. Trabajo en equipo: desarrollamos una solución de <strong>inteligencia artificial y visión por computadora</strong> para monitorear la atención académica en tiempo real.</p>
+          <ul class="logro__lista">
+            <li data-revelar="lateral" style="--orden:1">Analiza video en vivo del aula.</li>
+            <li data-revelar="lateral" style="--orden:2">Detecta distracciones e identifica cuándo un estudiante sostiene o usa el celular.</li>
+            <li data-revelar="lateral" style="--orden:3">Ajusta dinámicamente su índice de atención (score).</li>
+          </ul>
+          <div class="logro__datos" data-revelar="pop" style="--orden:3">
+            <span class="chip chip--destacado">Team ganador · Reto #3</span>
+            <span class="chip">Talento Innovador</span>
+            <span class="chip">Voxel51 · FiftyOne</span>
+          </div>
+        </div>
+
+        <div class="collage">
+          <figure class="foto-logro foto-logro--equipo" data-inclinar="8" data-revelar="giro">
+            <img src="assets/images/hackathon-equipo.jpg" alt="Equipo ganador de la Visual Agents Hackathon 2026 con el cartel Team Ganador, Reto número 3" loading="lazy" width="960" height="1280">
+            <figcaption>Team ganador · Reto #3</figcaption>
+          </figure>
+          <figure class="foto-logro foto-logro--diploma" data-inclinar="8" data-revelar="giro" style="--orden:1">
+            <img src="assets/images/hackathon-diploma.jpg" alt="Jhoan Sebastián con su diploma de Talento Innovador, ganador del Reto número 3" loading="lazy" width="960" height="1280">
+            <figcaption>Talento Innovador</figcaption>
+          </figure>
+          <figure class="foto-logro foto-logro--trabajo" data-inclinar="8" data-revelar="giro" style="--orden:2">
+            <img src="assets/images/hackathon-trabajo.jpg" alt="Puesto de trabajo durante la hackathon con el sistema de visión por computadora detectando personas en pantalla" loading="lazy" width="960" height="1280">
+            <figcaption>Durante la hackathon</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section class="capitulo capitulo--crema" id="proyectos" aria-labelledby="titulo-proyectos">
+      <div class="contenedor">
+        <div class="encabezado-capitulo">
+          <div>
+            <h2 class="titulo-seccion" id="titulo-proyectos">
+              <span data-revelar="linea"><span>Proyectos</span></span>
+            </h2>
+            <p class="subtitulo-seccion" data-revelar="lateral">Haz clic en cualquier tarjeta para abrir su caso de estudio.</p>
+          </div>
+          <span class="etiqueta etiqueta--pildora" id="contador-proyectos" aria-live="polite">04 / 04</span>
+        </div>
+
+        <div class="filtros" id="filtros-proyectos" role="group" aria-label="Filtrar proyectos por categoría"></div>
+        <div class="rejilla-proyectos" id="rejilla-proyectos"></div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCIA Y FORMACIÓN ========== -->
+    <section class="capitulo capitulo--cielo" id="trayectoria" aria-labelledby="titulo-trayectoria">
+      <div class="contenedor">
+        <div class="encabezado-capitulo">
+          <h2 class="titulo-seccion" id="titulo-trayectoria"><span data-revelar="linea"><span>Experiencia y formación</span></span></h2>
+          <span class="etiqueta etiqueta--pildora" data-revelar="pop">04 · Trayectoria</span>
+        </div>
+
+        <div class="trayectoria__rejilla">
+          <div>
+            <h3 class="columna-titulo">Experiencia</h3>
+            <article class="experiencia" data-revelar="giro">
+              <span class="experiencia__estado"><i aria-hidden="true"></i>En curso</span>
+              <h3>Practicante de Desarrollo de Software</h3>
+              <p class="experiencia__empresa">Electrificadora de Santander (ESSA)</p>
+              <div class="experiencia__meta">
+                <span class="chip">Marzo 2026 – junio 2027</span>
+                <span class="chip">Presencial · Bucaramanga</span>
+              </div>
+              <p>Proceso de prácticas en desarrollo de software. En la etapa actual me formo en desarrollo de software en Campuslands con el respaldo de ESSA: backend con Java, bases de datos, desarrollo web y metodologías ágiles. Después viene una etapa productiva dentro de la empresa, aplicando lo aprendido en proyectos reales.</p>
+            </article>
+          </div>
+
+          <div>
+            <h3 class="columna-titulo">Formación</h3>
+            <div class="formacion">
+              <article class="formacion__item" data-revelar="lateral">
+                <span class="formacion__fecha">2026 –<br>actualidad</span>
+                <div><h3>Desarrollo de Software</h3><p>Campuslands</p></div>
+              </article>
+              <article class="formacion__item" data-revelar="lateral" style="--orden:1">
+                <span class="formacion__fecha">2025</span>
+                <div><h3>Técnico en Sistemas Teleinformáticos</h3><p>SENA</p></div>
+              </article>
+              <article class="formacion__item" data-revelar="lateral" style="--orden:2">
+                <span class="formacion__fecha">2025</span>
+                <div><h3>Bachiller Académico</h3><p>Modalidad técnica en Sistemas Teleinformáticos · I.E. San José Trigal del Norte</p></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STACK TÉCNICO ========== -->
+    <section class="capitulo capitulo--marino" id="stack" aria-labelledby="titulo-stack">
+      <div class="contenedor">
+        <div class="stack__cabecera">
+          <div>
+            <span class="etiqueta etiqueta--pildora" data-revelar="pop">05 · Stack técnico</span>
+            <h2 class="titulo-seccion" id="titulo-stack" style="margin-top:1rem">
+              <span data-revelar="linea"><span>Con qué construyo</span></span>
+            </h2>
+            <p class="subtitulo-seccion" data-revelar="lateral">Las tecnologías que uso y las que estoy estudiando, agrupadas por área.</p>
+          </div>
+          <div class="stack__ilustraciones" aria-hidden="true">
+            <div data-ilustracion="control-de-versiones" style="--illos-ground:#0A1030; --illos-ink:#ffffff; --illos-accent:#FFC93C; --illos-dark:1"></div>
+            <div data-ilustracion="puerta-de-enlace-api" style="--illos-ground:#0A1030; --illos-ink:#ffffff; --illos-accent:#4DA3FF; --illos-dark:1"></div>
+          </div>
+        </div>
+        <div class="rejilla-stack" id="rejilla-stack"></div>
+      </div>
+    </section>
+
+    <!-- ========== CÓMO TRABAJO ========== -->
+    <section class="capitulo capitulo--crema" id="como-trabajo" aria-labelledby="titulo-como-trabajo">
+      <div class="contenedor">
+        <div class="encabezado-capitulo">
+          <h2 class="titulo-seccion" id="titulo-como-trabajo"><span data-revelar="linea"><span>Cómo trabajo</span></span></h2>
+          <span class="etiqueta etiqueta--pildora" data-revelar="pop">06 · Competencias</span>
+        </div>
+        <div class="rejilla-competencias">
+          <article class="competencia" data-revelar="giro"><span class="competencia__numero">01</span><h3>Calidad antes que cantidad</h3><p>Documento mis proyectos para que otros puedan instalarlos y entenderlos.</p></article>
+          <article class="competencia" data-revelar="giro" style="--orden:1"><span class="competencia__numero">02</span><h3>Aprendizaje autónomo</h3><p>Investigo y depuro errores por mi cuenta antes de escalar.</p></article>
+          <article class="competencia" data-revelar="giro" style="--orden:2"><span class="competencia__numero">03</span><h3>Trabajo en equipo</h3><p>Hackathon ganada en equipo y proyectos grupales con Scrum.</p></article>
+          <article class="competencia" data-revelar="giro" style="--orden:3"><span class="competencia__numero">04</span><h3>Disciplina y constancia</h3><p>Cursé la formación técnica del SENA en paralelo con el bachillerato.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="capitulo capitulo--coral" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <span class="etiqueta etiqueta--pildora" style="background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.5)" data-revelar="pop">07 · Contacto</span>
+        <h2 class="contacto__titulo" id="titulo-contacto" style="margin-top:1rem">
+          <span data-revelar="linea"><span>¿Construimos algo</span></span>
+          <span data-revelar="linea" style="--orden:1"><span>juntos?</span></span>
+        </h2>
+        <p class="contacto__intro" data-revelar="lateral">Busco una oportunidad en un equipo tecnológico donde crecer como desarrollador Full Stack. Escríbeme y conversamos.</p>
+
+        <div class="contacto__rejilla">
+          <div>
+            <a class="contacto__correo" href="#" data-correo-enlace data-revelar="giro"><span data-correo-texto></span></a>
+            <div class="contacto__acciones">
+              <button class="boton boton--claro" type="button" id="boton-copiar-correo" data-magnetico>Copiar correo <span class="boton__flecha" aria-hidden="true" style="background:rgba(16,22,58,.1)">⧉</span></button>
+              <a class="boton boton--contorno-claro" href="assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf" download data-enlace-cv data-magnetico>Descargar CV <span class="boton__flecha" aria-hidden="true">↓</span></a>
+            </div>
+            <p class="contacto__estado" id="estado-copiado" role="status"></p>
+          </div>
+          <div class="contacto__enlaces">
+            <a class="enlace-contacto" href="#" data-github-enlace target="_blank" rel="noopener noreferrer" data-revelar="lateral"><span><small>Código</small>GitHub</span><span aria-hidden="true">↗</span></a>
+            <a class="enlace-contacto" href="#" data-linkedin-enlace target="_blank" rel="noopener noreferrer" data-revelar="lateral" style="--orden:1"><span><small>Perfil profesional</small>LinkedIn</span><span aria-hidden="true">↗</span></a>
+            <a class="enlace-contacto" href="#" data-correo-enlace data-revelar="lateral" style="--orden:2"><span><small>Escríbeme</small>Correo</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span>© <span id="anio-actual"></span> Jhoan Sebastián Buitrago Sandoval · Bucaramanga, Colombia</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <!-- Modal de caso de estudio (se rellena desde js/proyectos-data.js) -->
+  <div class="modal" id="modal-proyecto" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+    <div class="modal__fondo" data-cerrar-modal></div>
+    <div class="modal__panel" id="modal-panel" tabindex="-1">
+      <button class="modal__cerrar" type="button" data-cerrar-modal>Cerrar <span aria-hidden="true">✕</span></button>
+      <div class="modal__cabecera" id="modal-cabecera">
+        <div>
+          <span class="tarjeta__etiqueta" id="modal-categoria"></span>
+          <h2 class="modal__titulo" id="modal-titulo"></h2>
+          <p class="modal__impacto" id="modal-impacto"></p>
+        </div>
+        <div class="modal__ilustracion" id="modal-ilustracion" aria-hidden="true"></div>
+      </div>
+      <div class="modal__cuerpo">
+        <div class="modal__bloque"><h3>Contexto</h3><p id="modal-contexto"></p></div>
+        <div class="modal__bloque"><h3>Qué es</h3><p id="modal-descripcion"></p></div>
+        <div class="modal__bloque" id="bloque-destacados"><h3 id="titulo-destacados">Lo más destacado</h3><ul class="modal__lista" id="modal-destacados"></ul></div>
+        <div class="modal__bloque" id="bloque-extra"><h3 id="titulo-extra"></h3><ul class="modal__lista" id="modal-extra"></ul></div>
+        <div class="modal__bloque modal__bloque--ancho"><h3>Tecnologías</h3><ul class="modal__tecnologias" id="modal-tecnologias"></ul></div>
+      </div>
+      <div class="modal__enlaces">
+        <a class="boton boton--contorno" id="modal-repo" href="#" target="_blank" rel="noopener noreferrer">Repositorio <span class="boton__flecha" aria-hidden="true">↗</span></a>
+        <a class="boton boton--contorno" id="modal-demo" href="#" target="_blank" rel="noopener noreferrer">Demo en vivo <span class="boton__flecha" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js desde CDN (r128, versión estable) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Orden importante: configuración y datos primero, módulos de comportamiento después, arranque al final -->
+  <script src="js/configuracion.js" defer></script>
+  <script src="js/proyectos-data.js" defer></script>
+  <script src="js/ilustraciones.js" defer></script>
+  <script src="js/escena-hero.js" defer></script>
+  <script src="js/menu-indice.js" defer></script>
+  <script src="js/efectos-scroll.js" defer></script>
+  <script src="js/inclinacion-3d.js" defer></script>
+  <script src="js/boton-magnetico.js" defer></script>
+  <script src="js/proyectos-interfaz.js" defer></script>
+  <script src="js/principal.js" defer></script>
+</body>
+</html>
