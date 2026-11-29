@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/*
+ * SISTEMA DE DISEÑO · PULSO
+ * Dirección visual: azul noche profundo + blanco cálido + acento naranja (acción) y verde (positivo).
+ * Todos los colores salen de estos tokens: no se usan colores sueltos en los componentes.
+ */
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-noche-950: #060b1a;
+  --color-noche-900: #0b1530;
+  --color-noche-800: #121f45;
+  --color-noche-700: #1c2d5e;
+  --color-noche-600: #2b4080;
+  --color-noche-100: #dfe5f5;
+
+  --color-calido-50: #fbf9f6;
+  --color-calido-100: #f5f1ea;
+  --color-calido-200: #ebe5da;
+  --color-calido-300: #d9d1c2;
+
+  --color-tinta-900: #141a2e;
+  --color-tinta-700: #3b4460;
+  --color-tinta-500: #6b7390;
+  --color-tinta-400: #8d94ad;
+
+  --color-pulso-400: #fb923c;
+  --color-pulso-500: #f97316;
+  --color-pulso-600: #ea580c;
+  --color-pulso-100: #ffedd5;
+
+  --color-exito-500: #16a34a;
+  --color-exito-600: #15803d;
+  --color-exito-100: #dcfce7;
+
+  --color-alerta-500: #d97706;
+  --color-alerta-100: #fef3c7;
+
+  --color-peligro-500: #dc2626;
+  --color-peligro-100: #fee2e2;
+
+  --shadow-tarjeta: 0 1px 2px rgb(11 21 48 / 0.04), 0 4px 16px rgb(11 21 48 / 0.05);
+  --shadow-elevada: 0 12px 40px rgb(11 21 48 / 0.18);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: var(--color-calido-50);
+    color: var(--color-tinta-900);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-pulso-500);
+    outline-offset: 2px;
+  }
+}
+
+/* Animaciones discretas */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes deslizar-entrada {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes brillo {
+  100% { transform: translateX(100%); }
+}
+.animar-aparecer { animation: aparecer 0.35s ease-out both; }
+.animar-toast { animation: deslizar-entrada 0.25s ease-out both; }
+
+/* Esqueleto de carga */
+.esqueleto {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-calido-200);
+  border-radius: 0.5rem;
+}
+.esqueleto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.55), transparent);
+  animation: brillo 1.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Cifras alineadas en tablas y KPIs */
+.cifras { font-variant-numeric: tabular-nums; }

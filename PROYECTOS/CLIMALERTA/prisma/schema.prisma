@@ -1,0 +1,39 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Snapshot histórico de cada evento observado en las fuentes abiertas.
+model EventoHistorico {
+  id         String   @id
+  titulo     String
+  categoria  String
+  severidad  String
+  latitud    Float
+  longitud   Float
+  fecha      DateTime
+  fuente     String
+  enlace     String
+  magnitud   Float?
+  registrado DateTime @default(now())
+
+  @@index([fecha])
+  @@index([categoria])
+}
+
+/// Personas que quieren recibir alertas de eventos cercanos a un punto.
+model SuscripcionAlerta {
+  id              String   @id @default(cuid())
+  correo          String
+  latitud         Float
+  longitud        Float
+  radioKm         Int      @default(500)
+  magnitudMinima  Float    @default(5)
+  creadaEn        DateTime @default(now())
+
+  @@unique([correo, latitud, longitud])
+}

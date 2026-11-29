@@ -1,0 +1,16 @@
+services:
+  base_datos:
+    image: postgres:17-alpine
+    container_name: clima-alerta-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: clima
+      POSTGRES_PASSWORD: clima_local
+      POSTGRES_DB: clima_alerta
+    ports:
+      - "5433:5432"
+    volumes:
+      - datos_postgres:/var/lib/postgresql/data
+
+volumes:
+  datos_postgres:

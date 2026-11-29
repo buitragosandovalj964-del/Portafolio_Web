@@ -1,0 +1,83 @@
+spring:
+  application:
+    name: rescatto
+  datasource:
+    url: ${RESCATTO_DB_URL:jdbc:postgresql://localhost:5433/rescatto}
+    username: ${RESCATTO_DB_USER:rescatto}
+    password: ${RESCATTO_DB_PASSWORD:rescatto_dev}
+    hikari:
+      # Pocas conexiones: los planes gratuitos de PostgreSQL limitan las conexiones simultáneas.
+      maximum-pool-size: ${RESCATTO_DB_POOL:5}
+  jpa:
+    open-in-view: false
+    hibernate:
+      # El esquema lo gobierna Flyway; Hibernate solo valida que coincida.
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    com.rescatto: INFO
+
+rescatto:
+  security:
+    # SOLO desarrollo. En producción se define RESCATTO_JWT_SECRET (mínimo 32 caracteres).
+    jwt-secret: ${RESCATTO_JWT_SECRET:dev-only-secret-change-me-in-production-0123456789}
+    access-token-minutes: 15
+    refresh-token-days: 7
+    # En producción (HTTPS) la cookie del refresh token debe ser Secure.
+    cookie-secure: ${RESCATTO_COOKIE_SECURE:false}
+    login-max-attempts: 5
+    login-lock-minutes: 15
+  reservation:
+    max-quantity-per-reservation: 5
+    max-active-per-client: 3
+    # R7: el cliente puede cancelar hasta N minutos ANTES DEL INICIO de la ventana de recogida.
+    cancel-minutes-before-start: 60
+    # R14: intentos fallidos de código por reserva antes de bloquearla.
+    pickup-code-max-attempts: 5
+  demo:
+    # Carga de datos de ejemplo (negocios ficticios). Apagada por defecto; se activa con RESCATTO_DEMO_ENABLED=true.
+    enabled: ${RESCATTO_DEMO_ENABLED:false}
+    # Retraso antes de empezar: deja que la app arranque primero (clave en máquinas con CPU mínima).
+    start-delay-seconds: ${RESCATTO_DEMO_START_DELAY:20}
+    # Días de historia que se generan. Pocos = carga rápida.
+    days: ${RESCATTO_DEMO_DAYS:10}
+  scheduling:
+    # Expiración automática de reservas y publicaciones (la fuente de verdad es el backend, no n8n).
+    enabled: ${RESCATTO_SCHEDULING_ENABLED:true}
+    expiration-interval-seconds: 60
+  restriction:
+    # R8: 3 inasistencias => restricción de 7 días (el admin puede levantarla).
+    no-show-limit: 3
+    duration-days: 7
+  admin-bootstrap:
+    # Si ambos están definidos y no existe ningún ADMIN, se crea uno al arrancar.
+    email: ${RESCATTO_ADMIN_EMAIL:}
+    password: ${RESCATTO_ADMIN_PASSWORD:}

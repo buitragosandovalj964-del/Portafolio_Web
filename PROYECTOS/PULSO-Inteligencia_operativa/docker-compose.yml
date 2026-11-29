@@ -1,0 +1,53 @@
+# PULSO · Entorno de desarrollo con Docker Compose
+#
+#   docker compose up -d db          -> solo la base de datos (para desarrollar con el backend en tu IDE)
+#   docker compose up -d --build     -> toda la aplicación en http://localhost:8080 (web + API + db)
+#
+# Los valores por defecto sirven para desarrollo local. Para otros entornos copia .env.example a .env.
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: pulso-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-pulso}
+      POSTGRES_USER: ${POSTGRES_USER:-pulso}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pulso_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pulso-datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-pulso} -d ${POSTGRES_DB:-pulso}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pulso-backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DB_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-pulso}
+      DB_USER: ${POSTGRES_USER:-pulso}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:-pulso_dev}
+      PULSO_JWT_SECRET: ${PULSO_JWT_SECRET:-clave-solo-para-desarrollo-local-cambiar-en-prod-0123456789}
+      PULSO_COOKIE_SECURE: ${PULSO_COOKIE_SECURE:-false}
+      PULSO_ALLOWED_ORIGINS: ${PULSO_ALLOWED_ORIGINS:-http://localhost:8081}
+      PULSO_DEMO_DATA: ${PULSO_DEMO_DATA:-true}
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+volumes:
+  pulso-datos:

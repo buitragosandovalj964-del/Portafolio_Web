@@ -1,0 +1,32 @@
+# Blueprint de Render: crea el servicio web de PULSO (web + API en un solo contenedor).
+# La base de datos NO va aquí: se usa Neon (PostgreSQL) porque la base gratuita de Render expira a los 30 días.
+# Las variables con "sync: false" se piden al crear el servicio (nunca se guardan en el repositorio).
+services:
+  - type: web
+    name: pulso
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: DB_URL
+        sync: false          # jdbc:postgresql://<host-de-neon>/<base>?sslmode=require
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: PULSO_JWT_SECRET
+        generateValue: true  # Render genera un secreto aleatorio largo
+      - key: PULSO_COOKIE_SECURE
+        value: "true"
+      - key: PULSO_DEMO_DATA
+        value: "true"        # solo para la demo pública: datos ficticios
+      - key: PULSO_DEMO_DAYS
+        value: "14"          # poca historia: el plan gratuito tiene muy poca CPU
+      - key: PULSO_DEMO_START_DELAY
+        value: "90"          # espera 90 s tras arrancar, para que Render marque el servicio como Live antes de cargar
+      - key: SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE
+        value: "5"           # pocas conexiones: el plan gratuito de Neon tiene límites

@@ -1,0 +1,54 @@
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      # GitHub Pages no tiene servidor: se omiten las rutas de API (usan base de datos y servidor).
+      - name: Quitar rutas de API para la versión estática
+        run: rm -rf src/app/api
+
+      - name: Compilar sitio estático
+        run: npm run build
+        env:
+          NEXT_PUBLIC_MODO_ESTATICO: "true"
+          NEXT_PUBLIC_RUTA_BASE: /CLIMALERTA
+          NEXT_PUBLIC_URL_SITIO: https://buitragosandovalj964-del.github.io/CLIMALERTA
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  desplegar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

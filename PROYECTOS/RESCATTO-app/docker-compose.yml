@@ -1,0 +1,43 @@
+name: rescatto
+
+# Base de datos local de RESCATTO.
+# Puerto 5433 en el host para no chocar con otros PostgreSQL locales (5432).
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: rescatto-db
+    environment:
+      POSTGRES_DB: rescatto
+      POSTGRES_USER: rescatto
+      POSTGRES_PASSWORD: rescatto_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - rescatto-datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rescatto -d rescatto"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Aplicación completa (API + frontend) en un contenedor: docker compose --profile app up --build
+  app:
+    profiles: ["app"]
+    build: .
+    container_name: rescatto-app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      RESCATTO_DB_URL: jdbc:postgresql://db:5432/rescatto
+      RESCATTO_DB_USER: rescatto
+      RESCATTO_DB_PASSWORD: rescatto_dev
+      RESCATTO_JWT_SECRET: clave-solo-para-pruebas-locales-con-docker-0123456789
+      RESCATTO_DEMO_ENABLED: "true"
+      RESCATTO_DEMO_START_DELAY: "15"
+      RESCATTO_DEMO_DAYS: "7"
+    ports:
+      - "8080:8080"
+
+volumes:
+  rescatto-datos:
