@@ -109,9 +109,10 @@
 
   const rellenarLista = (lista, textos) => lista.replaceChildren(...textos.map((texto) => crearElemento('li', '', texto)));
 
-  // "#" o vacío significa que el enlace aún no existe: se muestra deshabilitado
+  // "#" o vacío significa que el enlace no existe: el botón se oculta
   const configurarEnlace = (enlace, url, textoActivo, textoPendiente) => {
     const disponible = Boolean(url) && url !== '#';
+    enlace.hidden = !disponible;
     enlace.firstChild.textContent = `${disponible ? textoActivo : textoPendiente} `;
     if (disponible) {
       enlace.href = url;

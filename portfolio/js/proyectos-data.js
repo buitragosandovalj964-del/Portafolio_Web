@@ -14,8 +14,6 @@ window.CATEGORIAS_PROYECTOS = [
   { clave: 'fullstack', etiqueta: 'Full Stack' },
   { clave: 'backend', etiqueta: 'Backend / Java' },
   { clave: 'ia', etiqueta: 'IA y visión' },
-  { clave: 'automatizacion', etiqueta: 'Automatización' },
-  { clave: 'frontend', etiqueta: 'Frontend' }
 ];
 
 window.PROYECTOS_DATA = [
@@ -159,80 +157,6 @@ window.PROYECTOS_DATA = [
     ilustracion: 'base-de-datos',
     tema: { fondo: 'linear-gradient(145deg, #1553C7 0%, #1F6FEB 45%, #4DA3FF 100%)', texto: '#FFFFFF', sombra: 'rgba(31,111,235,0.75)', ground: '#1B62DB', ink: '#FFFFFF', acento: '#FFC93C', oscuro: 1 },
     urlRepo: 'https://github.com/buitragosandovalj964-del/Sistema_Colegio_Little_Horizons',
-    urlDemo: '#'
-  },
-  {
-    id: 'agendabot',
-    categoria: 'automatizacion',
-    etiquetaCategoria: 'Automatización · n8n',
-    titulo: 'AgendaBot',
-    resumen: 'Bot de Telegram que gestiona citas, tareas, hábitos y listas, con Google Sheets como base de datos.',
-    impacto: 'Organizar tu día desde un chat, sin abrir otra aplicación.',
-    contexto: 'Proyecto calificado de Campuslands («Proyecto IA1»).',
-    descripcion: 'Bot de Telegram que gestiona citas, tareas, hábitos y listas. Usa n8n Community Edition y Google Sheets como base de datos (8 hojas: citas, tareas, hábitos, listas, ítems de lista, usuarios, logs y sesiones).',
-    tituloDestacados: 'Arquitectura',
-    destacados: [
-      'Nodo enrutador que dirige cada mensaje al flujo correcto.',
-      'Nodo «cerebro» (Code node) con manejo de estado de sesión por usuario.',
-      'Google Sheets como base de datos con 8 hojas.'
-    ],
-    tituloExtra: 'Retos que resolví',
-    extra: [
-      'Flujos que fallaban en silencio con 0 filas.',
-      'Diferencias de tipo en el ID de usuario de Telegram.',
-      'Reconfiguración del webhook cuando cambiaba la URL de ngrok.'
-    ],
-    stack: ['n8n', 'Telegram Bot API', 'Google Sheets', 'Webhooks', 'ngrok'],
-    ilustracion: 'notificaciones',
-    tema: { fondo: 'linear-gradient(145deg, #FFB800 0%, #FFC93C 55%, #FFE08A 100%)', texto: '#10163A', sombra: 'rgba(255,184,0,0.8)', ground: '#FFC93C', ink: '#10163A', acento: '#FF4B2B', oscuro: 0 },
-    urlRepo: '#',
-    urlDemo: '#'
-  },
-  {
-    id: 'nomina-n8n',
-    categoria: 'automatizacion',
-    etiquetaCategoria: 'Automatización · n8n',
-    titulo: 'Automatización de nómina',
-    resumen: 'Flujo desde Google Forms hasta Google Sheets que calcula deducciones laborales colombianas y convierte USD a COP.',
-    impacto: 'Elimina el cálculo manual de nómina: del formulario al registro, sin intervención.',
-    contexto: 'Parte de mis flujos de automatización con n8n.',
-    descripcion: 'Flujo que parte de Google Forms, valida duplicados, convierte USD a COP con una API externa de tasas de cambio, calcula las deducciones laborales colombianas y registra el resultado en Google Sheets.',
-    tituloDestacados: 'Qué hace el flujo',
-    destacados: [
-      'Recibe los datos desde Google Forms.',
-      'Valida duplicados.',
-      'Convierte USD a COP con una API externa de tasas de cambio.',
-      'Calcula las deducciones laborales colombianas.',
-      'Registra el resultado en Google Sheets.'
-    ],
-    tituloExtra: 'Otros flujos',
-    extra: ['Auditoría de Google Drive.', 'Notificaciones por Discord y Gmail.'],
-    stack: ['n8n', 'Google Forms', 'Google Sheets', 'APIs REST', 'Gmail', 'Discord'],
-    ilustracion: 'tareas-programadas',
-    tema: { fondo: 'linear-gradient(145deg, #FF3D1F 0%, #FF4B2B 45%, #FF8A3D 100%)', texto: '#FFFFFF', sombra: 'rgba(255,75,43,0.75)', ground: '#FF5A33', ink: '#FFFFFF', acento: '#10163A', oscuro: 0 },
-    urlRepo: '#',
-    urlDemo: '#'
-  },
-  {
-    id: 'sebxz',
-    categoria: 'frontend',
-    etiquetaCategoria: 'Frontend · E-commerce',
-    titulo: 'SEBXZ',
-    resumen: 'Tienda online de ropa enfocada en la experiencia de usuario y la presentación de productos.',
-    impacto: 'Una tienda de moda construida con componentes reutilizables y diseño responsive.',
-    contexto: 'Proyecto de e-commerce de moda.',
-    descripcion: 'Tienda online de ropa enfocada en la experiencia de usuario y la presentación de productos.',
-    tituloDestacados: 'Lo más destacado',
-    destacados: [
-      'Arquitectura con Web Components reutilizables.',
-      'Diseño responsive.'
-    ],
-    tituloExtra: '',
-    extra: [],
-    stack: ['HTML5', 'CSS3', 'JavaScript', 'Web Components'],
-    ilustracion: 'embudo-analitico',
-    tema: { fondo: 'linear-gradient(145deg, #0A1030 0%, #141E4D 55%, #1F3A9C 100%)', texto: '#FFFFFF', sombra: 'rgba(10,16,48,0.85)', ground: '#101A47', ink: '#FFFFFF', acento: '#4DA3FF', oscuro: 1 },
-    urlRepo: '#',
     urlDemo: '#'
   }
 ];

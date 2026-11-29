@@ -92,3 +92,4 @@
 @media (min-width: 40em) and (max-width: 61.99em) {
   .tarjeta:not(.tarjeta--destacada) { grid-column: span 6; }
 }
+.boton[hidden] { display: none; }
