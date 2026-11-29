@@ -1,0 +1,48 @@
+/* Interacciones extra: barra de progreso, ráfagas de emojis, estela del cursor y chips saltarines */
+
+.progreso-lectura {
+  position: fixed; inset: 0 0 auto 0; height: 4px; z-index: 200;
+  background: var(--degradado-vivo);
+  transform-origin: left; transform: scaleX(0);
+  pointer-events: none;
+}
+
+.emoji-volador {
+  position: fixed; z-index: 300; pointer-events: none; user-select: none;
+  font-size: var(--tamano, 1.6rem); line-height: 1;
+  left: 0; top: 0;
+  animation: emoji-volar var(--duracion, 900ms) cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+@keyframes emoji-volar {
+  0% { transform: translate(var(--x0), var(--y0)) scale(0.4) rotate(0); opacity: 1; }
+  100% { transform: translate(var(--x1), var(--y1)) scale(1.1) rotate(var(--giro, 40deg)); opacity: 0; }
+}
+
+.estela-emoji {
+  position: fixed; z-index: 250; pointer-events: none; left: 0; top: 0;
+  font-size: 1.1rem; opacity: 0;
+  animation: estela-caer 700ms ease-out forwards;
+}
+@keyframes estela-caer {
+  0% { transform: translate(var(--x0), var(--y0)) scale(0.6); opacity: 0.9; }
+  100% { transform: translate(var(--x0), calc(var(--y0) + 28px)) scale(1.1); opacity: 0; }
+}
+
+.chip[data-emoji] { transition: transform 0.35s var(--curva-rebote); cursor: pointer; }
+.chip[data-emoji]:hover { transform: translateY(-4px) rotate(-3deg) scale(1.06); }
+.chip[data-emoji]:active { transform: scale(0.94); }
+
+.aviso-emoji {
+  position: fixed; left: 50%; bottom: 1.25rem; z-index: 300;
+  transform: translate(-50%, 1rem); opacity: 0;
+  padding: 0.55rem 1rem; border-radius: 999px;
+  background: var(--marino); color: var(--blanco); font-size: 0.9rem;
+  transition: opacity 0.3s, transform 0.4s var(--curva-rebote);
+  pointer-events: none;
+}
+.aviso-emoji.es-visible { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce), (hover: none) {
+  .estela-emoji { display: none; }
+}
