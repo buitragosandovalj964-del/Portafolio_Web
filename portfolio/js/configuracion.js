@@ -8,7 +8,7 @@
 window.CONFIGURACION_PORTAFOLIO = {
   correo: 'buitragosandovalj964@gmail.com',
   urlGithub: 'https://github.com/buitragosandovalj964-del',
-  urlLinkedin: 'https://www.linkedin.com/in/jhoan-sebasti%C3%A1n-buitrago-sandoval-30b52241a/',
+  urlLinkedin: 'https://www.linkedin.com/in/sebastianbuitrago-dev',
 
   // >>> HOJA DE VIDA: reemplaza el archivo assets/cv/Hoja_De_Vida_Sebastian_Buitrago.pdf
   // por tu PDF final (con ese mismo nombre) o cambia esta ruta.
